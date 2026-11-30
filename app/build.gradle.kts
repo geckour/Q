@@ -19,7 +19,7 @@ android {
     defaultConfig {
         applicationId = "com.geckour.q"
         versionCode = 58
-        versionName = "3.6.1"
+        versionName = "3.7.0"
         testInstrumentationRunner = "android.support.test.runner.AndroidJUnitRunner"
 
         val dropboxAppKey = secretProperty("DROPBOX_APP_KEY")
